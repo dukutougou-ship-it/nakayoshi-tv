@@ -28,6 +28,13 @@
 - [なかよしTV](https://tv.nakayoshishop.com/): サービス概要、料金、始め方、よくある質問
 - [アプリのダウンロード](https://tv.nakayoshishop.com/dl.html): Fire TV / Android、Windows、Mac向けアプリのダウンロード
 
+- [パリで日本のテレビ](https://tv.nakayoshishop.com/paris.html): 紅白はパリの昼。日本の夜を昼間にライブで。
+- [トロントで日本のテレビ](https://tv.nakayoshishop.com/toronto.html): 紅白は未明。追っかけ視聴が標準の見方です。
+- [VPNなしで見る](https://tv.nakayoshishop.com/vpn-nashi.html): VPNの操作なし。アプリを開くだけ。
+- [Fire TVで見る](https://tv.nakayoshishop.com/fire-tv.html): 設定チェックリスト付き。専用の箱は要りません。
+- [時差があっても](https://tv.nakayoshishop.com/jisa.html): 日本の夜8時は、あなたの街では何時？
+- [海外に住む親へ](https://tv.nakayoshishop.com/oya.html): 申し込みと設定は子ども、見るのは親。
+
 ## お問い合わせ
 
 - メール: info@nakayoshishop.com
